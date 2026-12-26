@@ -37,10 +37,10 @@ Profit Ratio = DIVIDE([Profit],[Income])
 
 Average_Check = DIVIDE([Income], SUM(Sales[Кількість]))
 
-## IncomOneClient
+## IncomeOneClient
 Коротко: виручка на одного клієнта
 
-IncomOneClient = DIVIDE([Income],[ActiveCustomers])
+IncomeOneClient = DIVIDE([Income],[ActiveCustomers])
 
 ## ActiveCustomers
 Коротко: загальна кількість клієнтів
